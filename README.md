@@ -9,9 +9,12 @@ npm install
 ```
 
 Para correr o servidor basta escrever no terminal (aberto nesta pasta):
-`node app.js`
 
-O servidor passa a estar disponível em _http://localhost:5000/_ e contém 3 endpoints:
+```bash
+node app.js
+```
+
+O servidor passa a estar disponível em `http://localhost:5000/` e contém 3 endpoints:
 
 | Endpoint       | Informação                                                                                                          |
 | -------------- | ------------------------------------------------------------------------------------------------------------------- |
